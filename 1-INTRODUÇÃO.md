@@ -5,7 +5,7 @@ próximas seções, serão apresentados os principais problemas que motivaram a 
 ferramenta de planejamento estratégico (Business Model Canvas), a visão geral da solução, e a descrição
 dos principais usuários da ferramenta.
 
-#1.1 MOTIVAÇÃO 
+# 1.1 MOTIVAÇÃO 
 Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova
 solução irá prover.
 &lt;Nesta seção são descritos, em linhas gerais, o cenário atual do negócio a ser impactado pela aplicação e a
@@ -14,15 +14,19 @@ pessoas envolvidas. Deve ficar claro o motivo para que os clientes e usuários f
 objetivo é motivar não apenas esses clientes/usuários como também a própria equipe de desenvolvimento.
 Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro para falar da situação do
 negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo,
-para cada problema identificado.&gt;~
+para cada problema identificado>|
 
 |O PROBLEMA É...|<DESCREVA BREVEMENTE O PROBLEMA IDENTIFICADO E AS EXPECTATIVAS DO CLIENTE/USUARIO PARA SUA SOLUÇÃO.>|
 |----------|----------|
 |QUE AFETA...|<Que stakeholders são afetados por este problema? como?>|
-|O impacto disto é...|,que tipo de consequência isto ocasiona?>|
-|A SOLUÇÃO SERIA...|<Liste os requisitos esperados da solução a ser construída, relacionados ao problema
- identificado. Tecnologias específicas para a solução do problema apresentado>|
+|O impacto disto é...|<que tipo de consequência isto ocasiona?>|
+|A SOLUÇÃO SERIA...|<Liste os requisitos esperados da solução a ser construída, relacionados ao problema identificado. Tecnologias específicas para a solução do problema apresentado>|
 
+## 1.2 BUSINESS MODEL CANVAS 
+Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de
+planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o
+modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões
+de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
 
 
